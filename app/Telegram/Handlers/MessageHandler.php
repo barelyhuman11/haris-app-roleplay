@@ -126,7 +126,7 @@ class MessageHandler
 
             // Force cut message to 3000 characters (Telegram limit is 4096)
             $deepseekId = $result['id'] ?? null;
-            $sentMessageId = $this->sendChunk($chatId, mb_substr($content, 0, 3000), $deepseekId);
+            $sentMessageId = $this->sendChunk($chatId, mb_substr($content, 0, 4000), $deepseekId);
 
             $aiMessage = Message::create([
                 'type'        => 'AI',
