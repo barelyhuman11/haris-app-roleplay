@@ -74,7 +74,7 @@ class CallbackQueryHandler
                         ->setParameters([
                             'chat_id'      => $chatId,
                             'message_id'   => $telegramMessageId,
-                            'text'         => MarkdownToTelegramHtml::convert(mb_substr($content, 0, 3000)),
+                            'text'         => MarkdownToTelegramHtml::convert(mb_substr($content, 0, 4000)),
                             'parse_mode'   => 'HTML',
                             'reply_markup' => json_encode([
                                 'inline_keyboard' => [

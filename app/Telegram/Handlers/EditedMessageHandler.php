@@ -79,7 +79,7 @@ class EditedMessageHandler
         if ($result) {
             $content = $result['choices'][0]['message']['content'];
             $deepseekId = $result['id'] ?? null;
-            $sentMessageId = $this->sendChunk($chatId, mb_substr($content, 0, 3000), $deepseekId);
+            $sentMessageId = $this->sendChunk($chatId, mb_substr($content, 0, 4000), $deepseekId);
 
             $aiMessage = Message::create([
                 'type'        => 'AI',
