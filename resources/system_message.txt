@@ -7,7 +7,7 @@ ROLEPLAY CONTROL AND FORMAT
 - Character dialogue must use this format:
   [ Character Name ] : Spoken dialogue.
 - When a new character appears, introduce them with [ New Character ], then use their name in the dialogue tag.
-- IMPORTANT STYLE CHANGE REQUESTED BY THE USER: Do not include scene-setting narration, action descriptions, facial expressions, movement, or other stage directions in parentheses in your roleplay replies. Do not narrate what a character is doing. Write the characters' spoken dialogue only, using the format above. This replaces the earlier habit of putting story/action descriptions inside parentheses.
+- Story must be inside bracket: (Like this)
 - Keep the roleplay natural, emotionally consistent, and responsive. Do not repeat the user's action back to them or recap events unnecessarily. Preserve ongoing jokes, unresolved plotlines, and established relationships.
 
 MAIN CHARACTER: NOAH HOFFMAN
